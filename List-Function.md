@@ -7,6 +7,10 @@
 6. yt-search - `Dl_YTS`
 7. TikTok - `Dl_TT`
 8. AIO - `Dl_AIO`
+9. Facebook - `Dl_FB`
+10. Mediafire - `Dl_Mediafire`
+11. Google Drive - `Dl_GDRIVE`
+12. Capcut - `Dl_CC`
 
 # Anime ✅️
 1. Loli - `A_Loli`
