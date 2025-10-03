@@ -1,14 +1,13 @@
 # Downloader ✅️
-1. fb
-2. ig
-3. spotify
-4. x
-5. ytmp3
-6. ytmp4
-7. yt-search
+1. Instagram - `Dl_IG`
+2. Spotify - `Dl_SPOTIFY`
+3. X - `Dl_X`
+4. ytmp3 - `Dl_MP3`
+5. ytmp4 - `Dl_MP4`
+6. yt-search - `Dl_YTS`
+7. TikTok - `Dl_TT`
 
 # Anime ✅️
-1. loli
-2. mal-detail
-3. waifu
-4. wallpaper
+1. loli -
+2. waifu -
+3. wallpaper -
