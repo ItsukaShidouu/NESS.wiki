@@ -6,8 +6,9 @@
 5. ytmp4 - `Dl_MP4`
 6. yt-search - `Dl_YTS`
 7. TikTok - `Dl_TT`
+8. AIO - `Dl_AIO`
 
 # Anime ✅️
-1. loli -
-2. waifu -
-3. wallpaper -
+1. loli - `A_Loli`
+2. waifu - `A_Waifu`
+3. wallpaper - `A_Wall`
