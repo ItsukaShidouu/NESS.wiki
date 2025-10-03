@@ -9,6 +9,7 @@
 8. AIO - `Dl_AIO`
 
 # Anime ✅️
-1. loli - `A_Loli`
-2. waifu - `A_Waifu`
-3. wallpaper - `A_Wall`
+1. Loli - `A_Loli`
+2. Waifu - `A_Waifu`
+3. Wallpaper - `A_Wall`
+4. Cosplayer - `A_Cos`
