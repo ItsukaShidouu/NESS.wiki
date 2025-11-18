@@ -16,4 +16,3 @@
 1. Loli - `A_Loli`
 2. Waifu - `A_Waifu`
 3. Wallpaper - `A_Wall`
-4. Cosplayer - `A_Cos`
