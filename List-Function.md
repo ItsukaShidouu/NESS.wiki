@@ -1,3 +1,5 @@
+---
+
 # Downloader ✅️
 1. Instagram - `Dl_IG`
 2. Spotify - `Dl_SPOTIFY`
@@ -16,3 +18,20 @@
 1. Loli - `A_Loli`
 2. Waifu - `A_Waifu`
 3. Wallpaper - `A_Wall`
+
+---
+
+Basic usage example:
+
+```js
+import ness from 'ness-downloader';
+
+(async () => {
+  try {
+    const data = await ness.Dl_YTS('search query');
+    console.log(data);
+  } catch (err) {
+    console.error('Error:', err.message);
+  }
+})();
+```
